@@ -1,0 +1,230 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.png">
+                Spotify
+            </li>
+
+            <li>Home</li>
+            <li>About</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <div class="songList">
+
+            <h1>Playlist</h1>
+        </div>
+        
+
+        <div class="banner">
+            <img src="songwall.jpg">
+        </div>
+
+    </div>
+
+    <div class="bottom">
+
+        <input type="range" id="progressBar" value="0" min="0" max="100">
+
+        <div class="icons">
+
+            <button id="previous">⏮</button>
+
+            <button id="masterPlay">▶</button>
+
+            <button id="next">⏭</button>
+
+        </div>
+
+        <div id="songInfo">
+            No Song Selected
+        </div>
+
+    </div>
+    <div class="bottom">
+
+        <input type="range" id="progressBar" value="0" min="0" max="100">
+
+        <div class="controls">
+
+            <button id="previous">⏮</button>
+
+            <button id="masterPlay">▶</button>
+
+            <button id="next">⏭</button>
+
+            <span class="volumeText">🔊</span>
+
+            <input type="range" id="volumeBar" min="0" max="100" value="100">
+
+        </div>
+
+        <div id="songInfo">
+            No Song Playing
+        </div>
+
+    </div>
+    <h3 id="songInfo"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li class="brand">
+                <img src="logo.png" alt="">
+                Spotify
+            </li>
+
+            <li>Home</li>
+            <li>About</li>
+            <li>Library</li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Playlist -->
+        <div class="songList">
+
+            <h1>🎵 My Playlist</h1>
+
+            <div id="songContainer">
+
+                <!-- Song 1 -->
+                <div class="songItem">
+                    <img src="1.jpg" alt="">
+                    <span>Alan Walker - Fade</span>
+
+                    <button onclick="playSong(0)">
+                        ▶ Play
+                    </button>
+                </div>
+
+                <!-- Song 2 -->
+                <div class="songItem">
+                    <img src="2.jpg" alt="">
+                    <span>Faded</span>
+
+                    <button onclick="playSong(1)">
+                        ▶ Play
+                    </button>
+                </div>
+
+                <!-- Song 3 -->
+                <div class="songItem">
+                    <img src="3.jpg" alt="">
+                    <span>Darkside</span>
+
+                    <button onclick="playSong(2)">
+                        ▶ Play
+                    </button>
+                </div>
+
+                <!-- Song 4 -->
+                <div class="songItem">
+                    <img src="4.jpg" alt="">
+                    <span>On My Way</span>
+
+                    <button onclick="playSong(3)">
+                        ▶ Play
+                    </button>
+                </div>
+
+                <!-- Song 5 -->
+                <div class="songItem">
+                    <img src="5.jpg" alt="">
+                    <span>Spectre</span>
+
+                    <button onclick="playSong(4)">
+                        ▶ Play
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Banner -->
+        <div class="banner">
+
+            <img src="songwall.jpg" alt="">
+
+        </div>
+
+    </div>
+
+    <!-- Bottom Music Player -->
+    <div class="bottom">
+
+        <!-- Progress -->
+        <input
+            type="range"
+            id="progressBar"
+            value="0"
+            min="0"
+            max="100">
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="previous">⏮</button>
+
+            <button id="masterPlay">▶</button>
+
+            <button id="next">⏭</button>
+
+            <span class="volumeText">🔊</span>
+
+            <input
+                type="range"
+                id="volumeBar"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+        <!-- Song Name -->
+        <div id="songInfo">
+            No Song Playing
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
